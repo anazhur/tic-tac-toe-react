@@ -2,11 +2,35 @@
   width: 120px;
   height: 120px;
   font-size: 24px;
-  background-color: darkgray;
   text-align: center;
   display: flex;
   justify-content: center;
   align-items: center;
   line-height: 60px;
   cursor: pointer;
+  border-radius: var(--border-radius);
+  transition: var(--transition);
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  transition: var(--transition);
+  color: var(--color-dark);
+}
+
+.ghost {
+  opacity: 0;
+}
+.square.winner {
+  background: var(--color-light-hover);
+  }
+
+.square:hover {
+  background: var(--color-light-hover);
+}
+
+.square:hover .ghost {
+  opacity: 0.3;
+  color: var(--ghost-light-hover);
 }

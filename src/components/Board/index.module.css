@@ -1,6 +1,51 @@
+.wrapper {
+  position: relative;
+  transition: var(--transition);
+}
+
+.blured {
+  filter: blur(4px);
+}
+
 .board {
+  position: relative;
+
   display: grid;
   grid-template-columns: repeat(3, 120px);
   grid-template-rows: repeat(3, 120px);
-  gap: 5px;
+  gap: 6px;
 }
+
+.line {
+  position: absolute;
+  background: var(--ghost-light-hover);
+}
+
+.lineVertical1 {
+  width: 2px;
+  height: 100%;
+  left: 122px;
+  top: 0;
+}
+
+.lineVertical2 {
+  width: 2px;
+  height: 100%;
+  left: 248px;
+  top: 0;
+}
+
+.lineHorizontal1 {
+  height: 2px;
+  width: 100%;
+  top: 122px;
+  left: 0;
+}
+
+.lineHorizontal2 {
+  height: 2px;
+  width: 100%;
+  top: 248px;
+  left: 0;
+}
+

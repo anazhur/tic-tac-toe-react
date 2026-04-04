@@ -1,5 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Lacquer&family=Montserrat:wght@400;500;600&display=swap');
+
 * {
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+  transition: background 0.3s ease, color 0.3s ease, border 0.3s ease;
+}
+
+:root {
+  /* colors */
+  --color-dark: #310f31;
+  --color-light: #eeead4;
+
+  --color-dark-hover: #421842;
+  --color-light-hover: #e7e2c6;
+
+  --ghost-dark-hover: #643e64;
+  --ghost-light-hover: #beb899;
+
+  /* fonts */
+  --font-main: "Montserrat", sans-serif;
+  --font-accent: "Lacquer", cursive;
+
+  /* ui */
+  --border-radius: 8px;
+  --transition: 0.2s ease;
+}
+
+.dark {
+  --color-dark: #eeead4;
+  --color-light: #310f31;
+
+  --color-dark-hover: #e7e2c6;
+  --color-light-hover: #421842;
+
+  --ghost-dark-hover: #beb899;
+  --ghost-light-hover: #643e64;
+}
+
+body {
+  font-family: var(--font-main);
+  background: var(--color-light);
+  color: var(--color-dark);
+
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  overflow: hidden;
+
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.switcher {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+  cursor: pointer;
+
+  background: var(--color-light-hover);
+  color: var(--color-dark);
+
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.switcher:hover {
+  background-color: var(--ghost-light-hover);
 }
